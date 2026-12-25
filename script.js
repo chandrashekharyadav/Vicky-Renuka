@@ -13,11 +13,13 @@
     d.append(el('b', '', p.d), p.m, el('br'), p.y);
     var h = el('h3', '', e.hi); h.lang = 'hi';
     t.append(h, el('p', '', e.en));
-    [e.weekday, e.note].forEach(function (x) { if (x) t.append(el('p', '', x)); });
+    if (e.note) t.append(el('p', '', e.note));
+    if (e.weekday) d.append(el('span', '', e.weekday));
     li.append(d, t); $('events').append(li);
     if (e.main) {
       document.querySelector('[data-day]').textContent = +p.d;
       document.querySelector('[data-month]').textContent = p.m + ' ' + p.y;
+      document.querySelector('[data-weekday]').textContent = e.weekday || '';
     }
   });
   (function (v, box) {
