@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vicky &amp; Renuka · Wedding Invitation</title>
+<meta name="description" content="You are cordially invited, with your family, to the wedding of Vicky and Renuka.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a0c18">
+<meta property="og:title" content="Vicky &amp; Renuka · Wedding Invitation">
+<meta property="og:description" content="Tap to open the invitation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%236b1222'/%3E%3Cpath d='M16 6q8 9 0 19q-8-10 0-19z' fill='%23f0b23e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js locked'</script>
+</head>
+<body>
+
+<div class="cover" id="cover">
+  <div class="cover-in">
+    <div class="letter" aria-hidden="true"><span lang="hi">॥ शुभ विवाह ॥</span><b>Vicky<i>&amp;</i>Renuka</b></div>
+    <div class="env-body" aria-hidden="true"></div>
+    <div class="env-flap" aria-hidden="true"></div>
+    <p class="cover-top" lang="hi">आमंत्रण-पत्र</p>
+    <button class="seal" id="open" type="button" aria-label="Open the invitation"><span lang="hi">वि<i>♥</i>रे</span></button>
+    <div class="cover-text"><b>Vicky &amp; Renuka</b><span>Tap the seal to open</span></div>
+  </div>
+</div>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Turn music on"><i></i><i></i><i></i></button>
+
+<main>
+  <header class="stage" id="stage">
+    <div class="window" id="window">
+      <div class="scene ganesh on">
+        <img src="assets/ganesha.jpg" alt="Lord Ganesha seated on a lotus" width="800" height="1200">
+        <div class="low"><p lang="hi" class="hi-lg">॥ श्री गणेशाय नमः ॥</p><p>With the immense blessings of Almighty God</p></div>
+      </div>
+      <div class="scene mid">
+        <p>We are getting married</p>
+        <p class="mono" aria-label="V and R">V<i>&amp;</i>R</p>
+        <p lang="hi" class="hi-lg">विक्की संग रेणुका</p>
+      </div>
+      <div class="scene mid">
+        <p lang="hi" class="hi-lg">मंगल परिणय</p>
+        <p>The wedding of</p>
+        <p class="nm">Vicky Kumar Thakur</p>
+        <p class="amp">&amp;</p>
+        <p class="nm">Kumari Renuka</p>
+      </div>
+      <div class="scene mid">
+        <p lang="hi" class="hi-lg">शुभ विवाह</p>
+        <p class="bigday" data-day></p>
+        <p class="nm sm" data-month></p>
+        <p>We look forward to<br>celebrating with you</p>
+      </div>
+    </div>
+    <svg class="frame" id="frame" aria-hidden="true"></svg>
+    <div class="garlands" id="garlands" aria-hidden="true"></div>
+    <div class="dots" id="dots"></div>
+  </header>
+
+  <section class="ivory invite">
+    <div class="rise">
+      <p class="shloka" lang="hi">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+      <p class="dear">Respected Sir/Madam,</p>
+      <p>With the immense blessings of Almighty God</p>
+    </div>
+
+    <article class="person rise">
+      <img src="assets/groom.jpg" alt="Vicky Kumar Thakur" width="600" height="800" loading="lazy">
+      <p class="pre">Ayushman</p>
+      <h2>Vicky Kumar Thakur</h2>
+      <p>Grandson of Late Kripal Thakur<br>and Late Chamni Devi</p>
+      <p>Son of <strong>Shri Shashibhushan Thakur</strong><br>and <strong>Smt. Sharda Devi</strong></p>
+      <p class="home">Village Bilari, P.O. Bahera, P.S. Piparwar,<br>District Chatra (Jharkhand)</p>
+    </article>
+
+    <p class="sang rise" aria-label="With"><svg viewBox="0 0 100 90" aria-hidden="true"><path d="M50 86C12 58 3 40 3 25C3 9 15 3 26 3C38 3 46 10 50 19C54 10 62 3 74 3C85 3 97 9 97 25C97 40 88 58 50 86Z"/></svg><span lang="hi">संग</span></p>
+
+    <article class="person rise">
+      <img src="assets/bride.jpg" alt="Kumari Renuka" width="600" height="800" loading="lazy">
+      <p class="pre">Ayushmati</p>
+      <h2>Kumari Renuka</h2>
+      <p>Granddaughter of Late Tulsi Thakur<br>and Late Dukhni Devi</p>
+      <p>Daughter of <strong>Late Suresh Thakur</strong><br>and <strong>Smt. Jhalo Devi</strong></p>
+      <p class="home">Kathara No. 4 Colony, Qtr. No. 1B/223,<br>District Bokaro (Jharkhand)</p>
+    </article>
+  </section>
+
+  <section class="maroon parinay">
+    <div class="rise">
+      <h2 lang="hi">मंगल परिणय</h2>
+      <p>You are cordially invited with your family to grace the auspicious wedding ceremony of the bride and groom with your presence and blessings.</p>
+    </div>
+    <div class="count rise" id="count" hidden>
+      <p>The wedding day is near</p>
+      <div class="clock" role="timer" aria-label="Time until the wedding">
+        <div><b id="cd">0</b>Days</div><div><b id="ch">0</b>Hours</div><div><b id="cm">0</b>Minutes</div><div><b id="cs">0</b>Seconds</div>
+      </div>
+    </div>
+    <figure class="photo rise">
+      <img src="assets/couple-day.jpg" alt="Renuka and Vicky together" width="1400" height="1056" loading="lazy">
+    </figure>
+    <p class="verse rise" lang="hi">दो दिल मिले, दो फूल खिले, दो सपनों ने शृंगार किया।<br>दो दूर देश के पथिकों ने संग-संग चलना स्वीकार किया॥</p>
+  </section>
+
+  <section class="ivory programme">
+    <div class="rise">
+      <p class="shloka" lang="hi">मंगलम् भगवान विष्णुः, मंगलम् गरुड़ध्वजः।<br>मंगलम् पुण्डरीकाक्षः, मंगलाय तनो हरिः॥</p>
+      <h2 lang="hi">वैवाहिक कार्यक्रम</h2>
+      <p>Wedding programme</p>
+    </div>
+    <ol id="events"></ol>
+  </section>
+
+  <section class="green kids rise">
+    <p class="kidline" lang="hi">“मेरे मामा/चाचा की छादी में<br>जलुल से जलुल आना…”</p>
+    <p lang="hi">विण्ड, कृत, चिक्कु, फुचुक</p>
+  </section>
+
+  <section class="ivory family">
+    <div class="rise">
+      <h2 lang="hi">स्वागतोत्सुक</h2>
+      <p class="sub">Welcome Committee</p>
+      <ul>
+        <li><b>Shri Manoj Thakur – Manju Devi</b><span>Fua-Fufa</span></li>
+        <li><b>Anju</b><span>Fua</span></li>
+        <li><b>Keshav Pramanik Thakur – Khushbu Thakur</b><span>Bahan-Bahnoi</span></li>
+        <li><b>Vikas Thakur – Rajnandani Thakur</b><span>Bhaiya-Bhabhi</span></li>
+      </ul>
+    </div>
+    <div class="rise">
+      <h2 lang="hi">दर्शनाभिलाषी</h2>
+      <p class="sub">Awaiting Your Presence</p>
+      <p>Shri Mahendra Thakur, Ravindra Thakur, Vikas, Anand, Naresh, Kishore, Dilip, Shubham, Rahul, Geetam, Aarav, Rajvik, Krit, Viraj and the entire Thakur family</p>
+    </div>
+    <div class="rise">
+      <h2 lang="hi">आकांक्षी</h2>
+      <p class="sub">With Best Wishes</p>
+      <p><strong>Shri Shashibhushan Thakur<br>Smt. Sharda Devi</strong></p>
+    </div>
+  </section>
+
+  <section class="maroon venue">
+    <div class="rise">
+      <h2 lang="hi">विवाह स्थल</h2>
+      <p class="sub">Venue</p>
+      <div id="venue"></div>
+    </div>
+  </section>
+
+  <footer class="close">
+    <img src="assets/couple-night.jpg" alt="Renuka and Vicky among evening lights" width="1400" height="1056" loading="lazy">
+    <div class="rise">
+      <p class="verse" lang="hi">रिश्ता अनमोल रत्न है, नाता प्यार का मोती है।<br>पावन परिणय हो दोनों का, जीवन पथ की ज्योति है॥</p>
+      <p class="sign">Vicky &amp; Renuka</p>
+    </div>
+  </footer>
+</main>
+
+<script src="details.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
